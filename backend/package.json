@@ -1,0 +1,7 @@
+{
+  "name": "kitprism-api",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node --watch server.js", "start": "node server.js" },
+  "dependencies": { "bcryptjs": "^3.0.3", "express": "^5.1.0", "mongoose": "^9.0.0" }
+}
